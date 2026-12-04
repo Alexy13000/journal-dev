@@ -4,3 +4,4 @@
 - 11/11/2026 14:47 : mise en production du portail client HC ONE — API des comptes côté HC Kiosk, administration dans l'intranet, nom public en HTTPS.
 - 21/11/2026 : travail sur le PMS Tiger, le Devis web et la page Chartes.
 - 29/11/2026 : journal de bord.
+- 04/12/2026 : journal de bord.
